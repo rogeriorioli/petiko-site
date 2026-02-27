@@ -1,0 +1,5 @@
+{
+  "name": "Petiko Agropet",
+  "description": "Site criativo para Petiko Agropet - Banho, tosa e os melhores cuidados para seu pet em Florianópolis.",
+  "requestFramePermissions": ["geolocation"]
+}

@@ -400,7 +400,7 @@ export const Contact = () => {
             </a>
             
             <div className="flex flex-wrap gap-4">
-              <a href="https://instagram.com" className="brutal-btn bg-white flex items-center gap-2 flex-1 justify-center min-w-[150px]">
+              <a href="https://www.instagram.com/petikoagropet/" target="_blank" rel="noopener noreferrer" className="brutal-btn bg-white flex items-center gap-2 flex-1 justify-center min-w-[150px]">
                 <Instagram size={20} /> Instagram
               </a>
               <a href="https://wa.me/5548992076001" className="brutal-btn bg-pet-teal text-white flex items-center gap-2 flex-1 justify-center min-w-[150px]">
@@ -480,7 +480,9 @@ export const Footer = () => {
         </div>
         
         <div className="flex gap-6">
-          <Instagram className="hover:text-pet-pink cursor-pointer transition-colors" />
+          <a href="https://www.instagram.com/petikoagropet/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <Instagram className="hover:text-pet-pink cursor-pointer transition-colors" />
+          </a>
           <Phone className="hover:text-pet-pink cursor-pointer transition-colors" />
         </div>
         <div className="flex items-center gap-2">

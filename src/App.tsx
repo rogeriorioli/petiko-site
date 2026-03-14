@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { Navbar, Hero, Services, FeaturedProducts, Testimonials, Contact, Footer, FloatingWhatsApp } from './components/Layout';
+import { Navbar, Hero, Services, FeaturedProducts, Testimonials, Contact, Footer, FloatingWhatsApp, InstagramFeed } from './components/Layout';
 
 export default function App() {
   return (
@@ -14,6 +14,7 @@ export default function App() {
         <Services />
         <FeaturedProducts />
         <Testimonials />
+        <InstagramFeed />
         <Contact />
       </main>
       <Footer />
